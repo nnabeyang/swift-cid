@@ -26,9 +26,9 @@ let package = Package(
     ],
     dependencies: [
         // Dependencies declare other packages that this package depends on.
-        .package(url: "https://github.com/swift-libp2p/swift-multibase.git", .upToNextMinor(from: "0.2.1")),
+        .package(url: "https://github.com/nnabeyang/swift-multibase.git", revision: "41e06fd49fc2b94307f8f47c1566bf0237d806d3"),
         .package(url: "https://github.com/swift-libp2p/swift-multicodec.git", .upToNextMinor(from: "0.2.1")),
-        .package(url: "https://github.com/swift-libp2p/swift-multihash.git", .upToNextMinor(from: "0.2.1")),
+        .package(url: "https://github.com/nnabeyang/swift-multihash.git", revision: "19d4a8a7e29cb38e8e528be58d2a5d2618b727db"),
     ],
     targets: [
         // Targets are the basic building blocks of a package. A target can define a module or a test suite.
